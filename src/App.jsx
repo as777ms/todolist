@@ -201,19 +201,19 @@ const App = () => {
                       {focusArea.replace(/([A-Z])/g, " $1")}
                     </Typography>
                     <Divider sx={{ mb: 2 }} />
-                    {/* {weeklyPlan[day][focusArea].map((task, idx) => (
-                      <Box key={idx} sx={{ display: "flex", alignItems: "center", mb: 1 }}>
-                        <Checkbox
+                    {weeklyPlan[day][focusArea].map((task, idx) => (
+                      <Box key={idx} sx={{ display: "flex", alignItems: "center",}}>
+                        {/* <Checkbox
                           color="primary"
                           checked={checked[`${day}-${task.task}`] || false}
                           onChange={() => handleCheck(day, task.task)}
-                        />
+                        /> */}
                         <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                           {task.icon}
                           <Typography variant="body2">{task.task}</Typography>
                         </Box>
                       </Box>
-                    ))} */}
+                    ))}
                     {/* Empty placeholders */}
                     {focusArea === "Placeholders" &&
   weeklyPlan[day].Placeholders.map((placeholder, idx) => (
